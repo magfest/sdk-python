@@ -5,7 +5,7 @@ Created on Nov 4, 2015
 '''
 
 try:
-    from ConfigParser import SafeConfigParser
+    from ConfigParser import ConfigParser as SafeConfigParser
     from ConfigParser import NoSectionError
 except ImportError:
     from configparser import ConfigParser as SafeConfigParser
